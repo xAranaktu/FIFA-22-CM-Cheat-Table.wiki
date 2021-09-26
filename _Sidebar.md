@@ -1,6 +1,5 @@
 * [Home](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki)
 * [Getting Started](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Getting-Started)
-* [Video Tutorials](https://www.youtube.com/playlist?list=PLUdOQC_o5fVAG4jf2Cf-qjV4ta59Dwj67)
 * [F.A.Q](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Frequently-asked-questions)
 * [Troubleshooting](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Troubleshooting)
 * Guides
