@@ -1,0 +1,12 @@
+* [Home](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki)
+* [Getting Started](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Getting-Started)
+* [Video Tutorials](https://www.youtube.com/playlist?list=PLUdOQC_o5fVAG4jf2Cf-qjV4ta59Dwj67)
+* [F.A.Q](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Frequently-asked-questions)
+* [Troubleshooting](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Troubleshooting)
+* Guides
+  * [Auto Activating scripts](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Auto-Activating-scripts-at-startup)
+  * [Editing Player](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Editing-Player)
+  * [Editing Player Age](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Editing-Player-Age)
+  * [Changing Player Head Model](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Changing-Player-Head-Model)
+  * [Players Development](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Players-Development)
+  * [CPU vs. CPU](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/CPUvsCPU)
