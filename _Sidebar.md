@@ -4,6 +4,7 @@
 * [Troubleshooting](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Troubleshooting)
 * Guides
   * [Auto Activating scripts](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Auto-Activating-scripts-at-startup)
+  * [Player Career - 999 Skill Points](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/999-Skill-Points)
   * [Editing Player](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Editing-Player)
   * [Editing Player Age](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Editing-Player-Age)
   * [Changing Player Head Model](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Changing-Player-Head-Model)
