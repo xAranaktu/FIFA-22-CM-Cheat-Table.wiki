@@ -7,6 +7,7 @@
   * [Player Career - 999 Skill Points](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/999-Skill-Points)
   * [Editing Player](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Editing-Player)
   * [Editing Player Age](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Editing-Player-Age)
+  * [Editing Player Name](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Editing-player-name)
   * [Changing Player Head Model](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Changing-Player-Head-Model)
   * [Players Development](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Players-Development)
   * [CPU vs. CPU](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/CPUvsCPU)
