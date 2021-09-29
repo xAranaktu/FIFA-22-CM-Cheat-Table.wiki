@@ -9,5 +9,7 @@ To obtain 999 Skill Points:
 3. Now,  in central you should be able to see that you have got 999 skill points
 
 ![](https://i.imgur.com/PtlY6E8.png)
+
 4. Go back to player growth and spend your unlimited points. :)
+
 5. Save Career Mode
