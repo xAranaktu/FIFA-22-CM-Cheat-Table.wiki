@@ -2,6 +2,7 @@ You have two ways to edit players in manager career mode:
 - [Through GUI (recommended way)](#editing-player-through-gui)
 - [Through Cheat Table](#editing-player-through-cheat-table)
  
+For player career check -> [Editing player in player career mode](#editing-player-in-player-career-mode)
 
 If you want to edit squad file check -> [Editing squad file](#editing-squad-file)
 
@@ -92,6 +93,12 @@ And you are done. :) Your edits will be saved permanently when you will save you
 
 Process is exactly the same for skill moves, potential, workrates, attributes like shooting, sprint speed etc.
 
+# Editing player in player career mode
+
+Player Editor won't work in created player career mode. The only way to edit play is to use the [999 skill points](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/999-Skill-Points) cheat or boost the exp received from training with this script:
+
+![](https://i.imgur.com/Fr9Shp6.png)
+ 
 # Editing squad file
 
 This feature was not planned by me, but looks like it's possible to edit squad file which can be used as a base for your new careers.
