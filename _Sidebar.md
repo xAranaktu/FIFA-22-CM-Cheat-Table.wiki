@@ -11,7 +11,6 @@
   * [Changing Player Head Model](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Changing-Player-Head-Model)
   * [Players Development](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Players-Development)
   * [CPU vs. CPU](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/CPUvsCPU)
-  
   * Player Career
     * [999 Skill Points](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/999-Skill-Points)
     * [Creating Transfer Offer](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/player-career-transfer-offer)
