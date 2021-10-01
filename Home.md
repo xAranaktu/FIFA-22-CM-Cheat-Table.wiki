@@ -603,40 +603,60 @@ This cheat table has also an graphical user interface (GUI) which makes editing 
     * `teamid` 
 * _Club Finances_ 
   * `Transfer Budget` 
-* **Players Development ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Players-Development))** 
-  * `Bonus Exp` 
-  * `Exp Multiplier` 
-  * _Boost only players_ 
-    * `PlayerID 1` 
-    * `PlayerID 2` 
-    * `PlayerID 3` 
-    * `PlayerID 4` 
-    * `PlayerID 5` 
-    * `PlayerID 6` 
-    * `PlayerID 7` 
-    * `PlayerID 8` 
-    * `PlayerID 9` 
-    * `PlayerID 10` 
-    * `PlayerID 11` 
-    * `PlayerID 12` 
-    * `PlayerID 13` 
-    * `PlayerID 14` 
-    * `PlayerID 15` 
-    * `PlayerID 16` 
-    * `PlayerID 17` 
-    * `PlayerID 18` 
-    * `PlayerID 19` 
-    * `PlayerID 20` 
-    * `PlayerID 21` 
-    * `PlayerID 22` 
-    * `PlayerID 23` 
-    * `PlayerID 24` 
-    * `PlayerID 25` 
-    * `PlayerID 26` 
-    * `PlayerID 27` 
-    * `PlayerID 28` 
-    * `PlayerID 29` 
-    * `PlayerID 30` 
+* _Editing Player_ 
+  * **Player Data ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Player-Data))** 
+    * `First Name` 
+    * `Last Name` 
+    * `Known As` 
+    * `Kit Name` 
+    * `Birth Year` 
+    * `Birth Month` 
+    * `Birth Day` 
+    * `Kit Number` 
+* _Training_ 
+  * _Manager CM_ 
+    * **Players Development ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Players-Development))** 
+      * `Bonus Exp` 
+      * `Exp Multiplier` 
+      * _Boost only players_ 
+        * `PlayerID 1` 
+        * `PlayerID 2` 
+        * `PlayerID 3` 
+        * `PlayerID 4` 
+        * `PlayerID 5` 
+        * `PlayerID 6` 
+        * `PlayerID 7` 
+        * `PlayerID 8` 
+        * `PlayerID 9` 
+        * `PlayerID 10` 
+        * `PlayerID 11` 
+        * `PlayerID 12` 
+        * `PlayerID 13` 
+        * `PlayerID 14` 
+        * `PlayerID 15` 
+        * `PlayerID 16` 
+        * `PlayerID 17` 
+        * `PlayerID 18` 
+        * `PlayerID 19` 
+        * `PlayerID 20` 
+        * `PlayerID 21` 
+        * `PlayerID 22` 
+        * `PlayerID 23` 
+        * `PlayerID 24` 
+        * `PlayerID 25` 
+        * `PlayerID 26` 
+        * `PlayerID 27` 
+        * `PlayerID 28` 
+        * `PlayerID 29` 
+        * `PlayerID 30` 
+  * _Created Player CM_ 
+    * **Grade Achieved XP ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Grade-Achieved-XP))** 
+      * `Value` 
+* _Manager_ 
+  * **Manager Rating - 99 ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Manager-Rating---99))** 
+  * **Manager Never Retire ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Manager-Never-Retire))** 
+  * **Make ManagerID editable ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Make-ManagerID-editable))** 
+    * `ManagerID` 
 * **Hire Scouts ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Hire-Scouts))** 
   * **Free 5/5 Scouts ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Free-55-Scouts))** 
   * _Detailed Info_ 
@@ -675,12 +695,127 @@ This cheat table has also an graphical user interface (GUI) which makes editing 
       * `Cost` 
       * `First Name` 
       * `Last Name` 
-* _Youth Academy_ 
+* **Job Offers ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Job-Offers))** 
+  * _Club Team_ 
+    * `Club Team ID` 
+    * `Wage` 
+    * _Optional (only visual change)_ 
+      * `League ID` 
+      * `Table Position` 
+      * `W` 
+      * `D` 
+      * `L` 
+  * _National Team_ 
+    * `National Team ID` 
+    * `Objective - World Cup` 
+    * `Objective - Continent Cup` 
+* _Play As Player_ 
+  * **Positive decision on transfer request ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Positive-decision-on-transfer-request))** 
+  * **Create Transfer Offer ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Create-Transfer-Offer))** 
+    * `New Team ID` 
+    * `Current Team ID` 
+    * `Transfer SUM` 
+    * `Wage` 
+  * **999 Skill Points ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-999-Skill-Points))** 
+* _Fitness_ 
+  * **Set at 100 on change ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Set-at-100-on-change))** 
+  * _Mass Edit_ 
+    * _Your Team_ 
+      * **Heal All Players ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Heal-All-Players))** 
+      * **Refill all players energy ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Refill-all-players-energy))** 
+* _Morale_ 
+  * _Mass edit players morale in team_ 
+    * **All Players - Very Unhappy ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---Very-Unhappy))** 
+    * **All Players - Unhappy ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---Unhappy))** 
+    * **All Players - Content ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---Content))** 
+    * **All Players - Happy ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---Happy))** 
+    * **All Players - Very Happy ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---Very-Happy))** 
+* _Form_ 
+  * _Mass edit players form in team_ 
+    * **All Players - Bad Form ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---Bad-Form))** 
+    * **All Players - Poor Form ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---Poor-Form))** 
+    * **All Players - Okay Form ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---Okay-Form))** 
+    * **All Players - Good Form ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---Good-Form))** 
+    * **All Players - Excellent Form ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---Excellent-Form))** 
+* _Sharpness_ 
+  * **Set at 100 on change ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Set-at-100-on-change))** 
+  * _Mass Edit_ 
+    * _Whole Game_ 
+      * **All Players - 1 Sharpness ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---1-Sharpness))** 
+      * **All Players - 10 Sharpness ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---10-Sharpness))** 
+      * **All Players - 30 Sharpness ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---30-Sharpness))** 
+      * **All Players - 50 Sharpness ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---50-Sharpness))** 
+      * **All Players - 75 Sharpness ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---75-Sharpness))** 
+      * **All Players - 100 Sharpness ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---100-Sharpness))** 
+    * _Your Team_ 
+      * **All Players - 1 Sharpness ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---1-Sharpness))** 
+      * **All Players - 10 Sharpness ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---10-Sharpness))** 
+      * **All Players - 30 Sharpness ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---30-Sharpness))** 
+      * **All Players - 50 Sharpness ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---50-Sharpness))** 
+      * **All Players - 75 Sharpness ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---75-Sharpness))** 
+      * **All Players - 100 Sharpness ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-All-Players---100-Sharpness))** 
+* **Youth Academy ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Youth-Academy))** 
+  * **Generate new report ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Generate-new-report))** 
+  * **Generate players with custom ID ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Generate-players-with-custom-ID))** 
+    * `PlayerID 1` 
+    * `PlayerID 2` 
+    * `PlayerID 3` 
+    * `PlayerID 4` 
+    * `PlayerID 5` 
+    * `PlayerID 6` 
+    * `PlayerID 7` 
+    * `PlayerID 8` 
+    * `PlayerID 9` 
+    * `PlayerID 10` 
+    * `PlayerID 11` 
+    * `PlayerID 12` 
+    * `PlayerID 13` 
+    * `PlayerID 14` 
+    * `PlayerID 15` 
+  * **Reveal Ovr & Pot ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Reveal-Ovr-&-Pot))** 
   * **Send scout to any country ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Send-scout-to-any-country))** 
     * `Nationality` 
-  * **Allow multiple scouts in same country ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Allow-multiple-scouts-in-same-country))** 
+  * **Allow multiple scouts in the same country ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Allow-multiple-scouts-in-the-same-country))** 
+  * **Free Missions ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Free-Missions))** 
+  * **15 Players Per Report ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-15-Players-Per-Report))** 
+  * **Attribute Modifier Range ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Attribute-Modifier-Range))** 
+    * `Primary range low` 
+    * `Primary range high` 
+    * `Secondary range low` 
+    * `Secondary range high` 
+  * **Potential Range ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Potential-Range))** 
+    * `Low` 
+    * `High` 
+  * _Age Range_ 
+    * `Low` 
+    * `High` 
+  * **100% chance for 5* weak foot ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-100%-chance-for-5-weak-foot))** 
+  * **100% chance for 5* skill moves ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-100%-chance-for-5-skill-moves))** 
+  * `Min Age for Promotion` 
 * _Global Transfer Network_ 
   * **Reveal player data (scouting players not needed) ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Reveal-player-data-(scouting-players-not-needed)))** 
+* _Match Settings_ 
+  * **Change Stadium ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Change-Stadium))** 
+    * `StadiumID` 
+  * **Half Length ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Half-Length))** 
+    * `Half Length` 
+  * **Time Of Day ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Time-Of-Day))** 
+    * `Time Of Day` 
+  * **Weather ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Weather))** 
+    * `Weather` 
+* **Sim Match Settings ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Sim-Match-Settings))** 
+  * `Max Cards` 
+  * `Perc Chance` 
+  * `Perc Drop` 
+  * `Chance Of Red` 
+  * `Chance Of Two Reds` 
+  * `Max Injures` 
+  * **Don't lose stamina ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Don't-lose-stamina))** 
+  * `Base Fatigue` 
+* _Transfer HUB_ 
+  * **Change Release Clause value to 1 ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Change-Release-Clause-value-to-1))** 
+  * **Allow Transfer approach ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Allow-Transfer-approach))** 
+  * **Allow Loan approach ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Allow-Loan-approach))** 
 * **Side Changer ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Side-Changer))** 
   * **CPU vs CPU ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-CPU-vs-CPU))** 
   * **Control Home Team ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Control-Home-Team))** 
@@ -692,13 +827,16 @@ This cheat table has also an graphical user interface (GUI) which makes editing 
     * **Freeze timer ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Freeze-timer))** 
     * **Reset timer ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Reset-timer))** 
     * `TIME` 
+  * **Unlimited Substitutions (USER) ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Unlimited-Substitutions-(USER)))** 
   * _Home Team_ 
+    * **Home - Disable Substitutions (CPU) ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Home---Disable-Substitutions-(CPU)))** 
     * **Home - Injured players ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Home---Injured-players))** 
     * **Home - 5 stars skill moves ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Home---5-stars-skill-moves))** 
     * **Home - NeverTired players ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Home---NeverTired-players))** 
     * **Home - Tired players ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Home---Tired-players))** 
     * `Home - Goals scored` 
   * _Away Team_ 
+    * **Away - Disable Substitutions (CPU) ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Away---Disable-Substitutions-(CPU)))** 
     * **Away - Injured players ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Away---Injured-players))** 
     * **Away - 5 stars skill moves ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Away---5-stars-skill-moves))** 
     * **Away - NeverTired players ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Away---NeverTired-players))** 

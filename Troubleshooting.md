@@ -30,3 +30,10 @@ The most easiest fix for most of the errors is to just restart FIFA and Cheat En
 
 * "Failure determining what FIFA22.exe means"
     * This error occurs if you are not using 64bit version of the Cheat Engine. So, use "cheatengine-x86_64.exe" not "cheatengine-i386.exe" (or any other)
+
+* "Creating transfer in player career mode doesn't work"
+    * Make sure you don't have any pending transfer requests. Open Squad Hub -> Withdraw Transfer Request 
+    
+   ![](https://i.imgur.com/JgsfOYo.png)
+    
+   * After you done that simulate a few days and try to create transfer offer again 
