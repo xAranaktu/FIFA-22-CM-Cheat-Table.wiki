@@ -3,6 +3,9 @@
 FIFA 22 Team IDs -> [Here](https://docs.google.com/spreadsheets/d/12A4UR9nBNTZw4Z8mW54pSkl4NpVvSOr04v4FABk0-DE/edit#gid=1564670270)
 
 
+Video Tutorial -> [Here](https://www.youtube.com/watch?v=msWiMmMOsx4)
+
+
 # Job from any club
 
 0. Exit Career Mode if you are in it.
