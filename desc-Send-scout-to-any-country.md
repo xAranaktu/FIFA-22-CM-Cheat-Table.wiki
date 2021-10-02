@@ -12,7 +12,7 @@
 **DESCRIPTION**:
   Your scout will bring you players with any nationality you want (that are avilable in game)
 
-  FIFA 21 ids: https://docs.google.com/spreadsheets/d/13OGH_owsdChC52PflHv1SsqfBnFIJLu81kALHKOxl_g/edit?usp=sharing
+  FIFA 22 ids: https://docs.google.com/spreadsheets/d/12A4UR9nBNTZw4Z8mW54pSkl4NpVvSOr04v4FABk0-DE/edit#gid=1700805502
   You can use the "tabs" at the bottom of the page to navigate what section you want.
   For nationality ids check 'Nationality' tab
 
