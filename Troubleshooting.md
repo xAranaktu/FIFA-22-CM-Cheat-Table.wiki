@@ -31,6 +31,20 @@ The most easiest fix for most of the errors is to just restart FIFA and Cheat En
 * "Failure determining what FIFA22.exe means"
     * This error occurs if you are not using 64bit version of the Cheat Engine. So, use "cheatengine-x86_64.exe" not "cheatengine-i386.exe" (or any other)
 
+* "Error:.\lua/imports/MemoryManager.lua:289: Could not find valid offset for: ScreenID"
+    * For some reason Cheat Engine memory scanner doesn't work. It's very rare and I don't know any permanent fix. The only work around is to:
+        * Close the game and cheat engine.
+        * Download "offsets.ini" for your game version (if you got latest game version then download from folder with highest number ) from [here](https://mega.nz/folder/xB002aJZ#kag0ZUOhY3pfi65qJuPr1A)
+        
+        ![](https://i.imgur.com/YQZAdTD.png)
+
+        * Then put the downloaded "offsets.ini" in your folder with cheat table (overwrite existing file if needed)
+
+        ![](https://i.imgur.com/8EsF0Td.png)
+
+    * This will fix the problem only until you download next game update. Once you do that you will need to repeat the process.
+
+
 * "Creating transfer in player career mode doesn't work"
     * Make sure you don't have any pending transfer requests. Open Squad Hub -> Withdraw Transfer Request 
     
