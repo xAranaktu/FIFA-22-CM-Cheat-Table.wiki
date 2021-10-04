@@ -6,6 +6,10 @@ Also, __remember to, tick checkboxes only when you are activating scripts or ope
 ![.](https://i.imgur.com/WI6olK2.png)
 ***
 
+# Video Tutorial
+
+Video version of this guide is available [here](https://youtu.be/_7jqy7fh5Vo)
+
 
 # Installing Cheat Engine
 To run and use the FIFA 22 Career Mode Cheat Table you need to download and install latest version of [Cheat Engine](https://cheatengine.org/downloads.php).
