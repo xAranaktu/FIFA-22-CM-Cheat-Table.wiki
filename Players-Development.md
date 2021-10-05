@@ -7,7 +7,7 @@ The team training allows you to "train" sharpness, morale and form (all of them 
 The attributes can be trained in development plans.
 
 
-![](https://i.imgur.com/72r0I6k.png)
+![](https://i.imgur.com/JNWMrxV.png)
 
 Players are earning the experience points from development plans once a few, between Saturday and Sunday. But also, from playing games (there might be more factors, but I know only these two).
 Script allows you to manipulate te received exp from all sources. Doesn't matter if it's from development plan or from match (or anything other).
