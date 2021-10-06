@@ -34,6 +34,8 @@ First of all, it's not possible to change the manager name with cheat table at t
 
 6. So for Xavi it should look like this:
 
+![](https://i.imgur.com/kzZW4GO.png)
+
 ![](https://i.imgur.com/f6PqGL0.png)
 
 7. Alright, after you set all values you want you can save the changes. Do it by clicking on "Apply Changes" button.
