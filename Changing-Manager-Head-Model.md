@@ -42,7 +42,7 @@ First of all, it's not possible to change the manager name with cheat table at t
 
 ![](https://i.imgur.com/3PEZgqv.png)
 
-8. To make these changes permanenty ofc. you need to save your career save. :)
+8. To make these changes permanently ofc. you need to save your career save. :)
 
 # Making the manager "Editable"
 
