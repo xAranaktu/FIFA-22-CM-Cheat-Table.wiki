@@ -11,14 +11,14 @@
 I recommend to use [Cheat Engine 7.3](https://cheatengine.org/downloads.php) or newer for the FIFA 22 cheat table.
 
 ***
-![](https://i.imgur.com/pFsU5pT.png)
+![](https://i.imgur.com/A1CvRRl.png)
 
 The FIFA 22 Career Mode Cheat Table allows you to modify many aspects of you career mode.
 For example you can edit players (potential, attributes, name etc.), transfer budget, boost/nerf players development, play single career for more than 15 seasons, change weather/stadium/time of the day before match, send youth academy scout to any country... and many more!
 
 ***
 
-![](https://i.imgur.com/P0KBK7r.png)
+![](https://i.imgur.com/s7KsyrO.png)
 
 This cheat table has also an graphical user interface (GUI) which makes editing a little bit easier for inexperienced users.
 
@@ -31,12 +31,39 @@ This cheat table has also an graphical user interface (GUI) which makes editing 
 ![](https://i.imgur.com/EAwprpX.png)
 ![](https://i.imgur.com/go6CoXt.png)
 
+
+![](https://i.imgur.com/bRhxh4u.png)
+![](https://i.imgur.com/zNKDnFY.png)
+![](https://i.imgur.com/HZ0Jvpa.png)
+![](https://i.imgur.com/vTpHpAv.png)
+
+![](https://i.imgur.com/ew3qoa3.png)
+![](https://i.imgur.com/zDA9VCX.png)
+
 ***
 
 ### Current Features available in the latest version of FIFA 22 CM Cheat Table
 
 * _Non-CM Related_ 
   * **Dont Pause Game on AltTab ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Dont-Pause-Game-on-AltTab))** 
+  * _Game Settings_ 
+    * **Camera ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Camera))** 
+      * `Camera Height` 
+      * `Camera Zoom` 
+      * `Pro Camera Zoom` 
+      * `Pro Camera Speed` 
+      * `Pro Camera Swing` 
+  * **Free Fly Camera ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Free-Fly-Camera))** 
+    * `Use Gamepad for camera movement` 
+    * `Disable Zoom` 
+    * `Camera rotation multiplier` 
+    * `Camera move speed` 
+    * `X` 
+    * `Y` 
+    * `Z` 
+    * `RotV` 
+    * `RotH` 
+    * `Zoom` 
 * _FIFA Database Tables_ 
   * _Players Table_ 
     * _Player Info_ 
@@ -816,6 +843,17 @@ This cheat table has also an graphical user interface (GUI) which makes editing 
   * **Change Release Clause value to 1 ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Change-Release-Clause-value-to-1))** 
   * **Allow Transfer approach ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Allow-Transfer-approach))** 
   * **Allow Loan approach ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Allow-Loan-approach))** 
+* _Player Contract_ 
+  * **Contract Negotiation ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Contract-Negotiation))** 
+    * `Wage` 
+    * `Contract Length` 
+    * `Release Clause` 
+    * `Squad Role` 
+    * `Signing Bonus` 
+    * `Bonus Type` 
+    * `Bonus Type - Count` 
+    * `Bonus Type - Sum` 
+  * **Disable negotiation status checks ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Disable-negotiation-status-checks))** 
 * **Side Changer ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Side-Changer))** 
   * **CPU vs CPU ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-CPU-vs-CPU))** 
   * **Control Home Team ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Control-Home-Team))** 
@@ -879,3 +917,5 @@ This cheat table has also an graphical user interface (GUI) which makes editing 
     * `PlayerID 34` 
     * `PlayerID 35` 
 * **Free & Unlimited Releasing Players ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Free-&-Unlimited-Releasing-Players))** 
+* _Other_ 
+  * **Freeze Lineup ([desc](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/desc-Freeze-Lineup))** 
