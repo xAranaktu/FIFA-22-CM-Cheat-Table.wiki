@@ -11,7 +11,7 @@ Other tutorials related to player editing:
   * [Changing Player Head Model](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Changing-Player-Head-Model)
 
 Video Tutorial:
-- [HOW TO EDIT A PLAYER'S STATS, POTENTIAL AND OVERALL - by FIFER](https://youtu.be/AYzCC078xX8)
+- [here](https://youtu.be/V7LudmSLXJc)
 
 
 
