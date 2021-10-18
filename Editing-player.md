@@ -95,16 +95,14 @@ Process is exactly the same for skill moves, potential, workrates, attributes li
 
 # Editing player in player career mode
 
-The "enter Edit Pro" trick doesn't work this year, which basically means that the Player Editor won't work in created player career mode (I'm pretty sure it should work fine in real player career mode). 
+In real player career mode everything should work pretty much the same as in manager mode.
+In created player career, well...
 
-
-If you really want to know why:
-
-It doesn't work because the attibutes (and a few other things like SM/WF/WR) in this game mode are stored in other place of memory - let's say from `VPRO` class. Once a while game picks info from `VPRO` object, resets player row in `players` table and writes data from `VPRO` to player row in db. This behaviour makes it very hard for cheat table to make the player attributes editable and impossible to add an option for saving traits or tattoos permanently.
-
-So, the only way to edit created player is to use the [999 skill points](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/999-Skill-Points) cheat or boost the exp received from training with this script:
+Because of the "Player Growth" tree you can't edit the attributes as you like.
+The "enter Edit Pro" trick doesn't work this year, so, the only way to edit created player is to use the [999 skill points](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/999-Skill-Points) cheat or boost the exp received from training with this script:
 
 ![](https://i.imgur.com/Fr9Shp6.png)
+
  
 # Editing squad file
 
