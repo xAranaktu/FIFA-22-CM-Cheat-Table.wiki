@@ -4,6 +4,7 @@
 * [Troubleshooting](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Troubleshooting)
 * Guides
   * [Auto Activating scripts](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Auto-Activating-scripts-at-startup)
+  * [Editing Teamsheets](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Editing-Teamsheets)
   * [Youth Academy](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Youth-Academy)
   * [Creating Job Offer](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Manager-Job-Offer)
   * [Transfering players](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Transfering-Players-Between-Teams)
